@@ -1,0 +1,8 @@
+ratelimit==2.2.1
+reportlab==4.0.7
+flask==2.3.3
+requests==2.31.0
+ibm-cos-sdk==2.13.4
+python-dotenv==1.0.1
+gunicorn==21.2.0
+botocore>=1.34.0
